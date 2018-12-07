@@ -1,5 +1,15 @@
 # Quickstart Batou
 
+
+## SSH Verbindung
+
+In .ssh/config:
+
+  Host ikath*.zhkath.ch
+  User adm_syslab
+  IdentityFile ~/.ssh/id_rsa
+
+
 ## Lokales Environment
 
 - Repository klonen
