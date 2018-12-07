@@ -5,10 +5,11 @@
 
 In .ssh/config:
 
-  Host ikath*.zhkath.ch
-  User adm_syslab
-  IdentityFile ~/.ssh/id_rsa
-
+```
+Host ikath*.zhkath.ch
+User adm_syslab
+IdentityFile ~/.ssh/id_rsa
+```
 
 ## Lokales Environment
 
